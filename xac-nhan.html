@@ -19,12 +19,12 @@
 <h1 style="margin:0;font-size:30px;font-weight:800">Email đã được xác nhận</h1>
 <p style="margin:0;font-size:17px;line-height:1.6;color:#334155">Quay lại SonMap+ trên máy tính, nhập email và mật khẩu vừa đăng ký, rồi bấm <b>Dùng thử</b>.</p>
 </div>
-<div id="err" hidden style="background:#fffbeb;border:1px solid #f59e0b;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div id="err" style="background:#fffbeb;border:1px solid #f59e0b;border-radius:16px;padding:32px;display:none;flex-direction:column;gap:14px">
 <h1 style="margin:0;font-size:28px;font-weight:800">Link xác nhận đã hết hạn hoặc đã dùng</h1>
 <p style="margin:0;font-size:17px;line-height:1.6;color:#334155">Thử bấm <b>Dùng thử</b> trong SonMap+. Nếu vẫn báo chưa xác nhận, liên hệ quản trị qua Zalo 0939 701 270 hoặc email tohoaison1mthg@gmail.com.</p>
 </div>
 <a href="./" style="color:#1f4e79;font-weight:600">Về trang SonMap+</a>
 </main>
-<script>if(window.__loi||/error/.test(location.search)){document.getElementById('ok').hidden=true;document.getElementById('err').hidden=false;}</script>
+<script>if(window.__loi||/error/.test(location.search)){document.getElementById('ok').style.display='none';document.getElementById('err').style.display='flex';}</script>
 </body>
 </html>
